@@ -11,6 +11,7 @@ python-dotenv = "^1.2.4"
 requests = "^2.34.2"
 pandas = "^3.0.6"
 openpyxl = "^3.1.5"
+psycopg2 = "^2.9.13"
 
 [build-system]
 requires = ["poetry-core"]
